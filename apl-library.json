@@ -1,0 +1,20 @@
+{
+  "name": "openplantbook_sdk",
+  "package": "openplantbook-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة openplantbook_sdk للغة APL",
+  "description": "مكتبة openplantbook_sdk للغة APL. كلمات عربية للغة APL تلف حزمة openplantbook_sdk.",
+  "entry": "openplantbook_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openplantbook-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openplantbook_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openplantbook_sdk"
+}
